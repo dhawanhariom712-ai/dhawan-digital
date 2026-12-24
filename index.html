@@ -1,279 +1,228 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#091225">
-<title>DHAWAN DIGITAL — Think Digital. Grow Global.</title>
-<meta name="description" content="DHAWAN DIGITAL — Digital marketing, website development, branding and technology services.">
-<style>
-:root{--bg:#081225;--panel:#101e38;--blue:#2878ff;--muted:#9eacc4;--line:#263957;--white:#f7faff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#14366a55,transparent 42%),var(--bg);color:var(--white);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,92%);margin:auto}.top{position:sticky;top:0;z-index:20;background:#081225ef;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.09em}.mark{width:42px;height:42px;border:1px solid #8dbaff;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#2878ff,#102c62);font:900 25px Georgia;box-shadow:0 0 25px #2878ff55}.brand small{display:block;color:#a9bbd8;font-size:9px;letter-spacing:.19em;font-weight:600}.links{display:flex;align-items:center;gap:23px;color:#c1cde0;font-size:13px}.links a:hover{color:#fff}.actions{display:flex;align-items:center;gap:9px}.btn{border:1px solid #41618d;border-radius:10px;padding:10px 16px;color:white;background:#142744;font-weight:700;font-size:13px}.btn.primary{background:linear-gradient(110deg,#1768ed,#3699ff);border-color:#4698ff;box-shadow:0 8px 25px #1768ed45}.btn.ghost{background:transparent}.hero{padding:95px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#9fc9ff;border:1px solid #2e5b91;background:#10274a;border-radius:100px;padding:6px 12px;font-size:11px;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;background:#5ca8ff;border-radius:50%;box-shadow:0 0 12px #5ca8ff}.hero h1{font-size:clamp(43px,6vw,76px);line-height:1.02;letter-spacing:-.055em;margin:22px 0}.hero h1 span{background:linear-gradient(90deg,#fff,#82baff 65%,#dce6f5);color:transparent;background-clip:text}.lead{color:#afbdd3;max-width:600px;font-size:17px}.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.heroNote{font-size:12px;color:#8294b0}.visual{min-height:390px;border:1px solid #34517a;border-radius:28px;background:linear-gradient(145deg,#12294b,#09152a 70%);box-shadow:0 18px 55px #02081780;padding:26px;position:relative;overflow:hidden}.orbit{position:relative;border:1px solid #5b8fc966;border-radius:50%;width:260px;height:260px;margin:38px auto;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #5b8fc944;border-radius:50%;inset:25px}.orbit:after{inset:-24px}.core{width:125px;height:125px;border-radius:32px;background:linear-gradient(145deg,#2b82ff,#102d62);display:grid;place-items:center;font:900 76px Georgia;color:#fff;border:1px solid #9bcaff;box-shadow:0 0 55px #2878ff77}.orbtag{position:absolute;background:#132b4e;border:1px solid #436b9d;padding:8px 12px;border-radius:10px;font-size:11px;color:#d9e9ff}.t1{top:12px;left:0}.t2{right:-15px;top:90px}.t3{bottom:8px;left:10px}.visualFoot{position:absolute;bottom:22px;left:25px;right:25px;display:flex;justify-content:space-between;color:#91a7c8;font-size:11px}.section{padding:76px 0}.sectionHead{max-width:650px;margin-bottom:34px}.kicker{color:#70b3ff;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:10px 0 13px;letter-spacing:-.035em}.sub{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#122440,#0d1a30);border:1px solid var(--line);border-radius:17px;padding:23px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#4b83c4}.ico{width:43px;height:43px;border-radius:12px;background:#183b6c;color:#91c4ff;display:grid;place-items:center;font-size:20px;margin-bottom:17px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:#9eacc4;font-size:13px}.about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.aboutBox{border:1px solid #34517a;border-radius:20px;padding:30px;background:linear-gradient(145deg,#122b50,#0d1b31)}.values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.value{padding:14px;background:#0c1b32;border:1px solid #294363;border-radius:12px;font-size:13px}.value b{display:block;color:#cfe4ff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{border-top:2px solid #398cff;padding:18px 5px}.step strong{font-size:12px;color:#77b8ff;letter-spacing:.1em}.step h3{margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}.cta{padding:36px;border-radius:22px;background:linear-gradient(110deg,#16488c,#102849 65%,#172b49);border:1px solid #477bb8;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{margin:0 0 7px}.cta p{margin:0;color:#c0d3ed}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#b8c8df}.field input,.field textarea,.field select{width:100%;border:1px solid #334c70;background:#09172c;color:white;border-radius:10px;padding:12px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#5ba2ff}.field textarea{min-height:105px;resize:vertical}.formCard{max-width:780px}.hint{font-size:11px;color:#8ea2bf}.footer{border-top:1px solid var(--line);padding:30px 0;color:#8fa1bd;font-size:12px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.adminGate{max-width:480px;margin:40px auto}.hidden{display:none!important}.adminShell{display:grid;grid-template-columns:220px 1fr;gap:18px}.side{padding:18px;background:#0c1a30;border:1px solid var(--line);border-radius:15px;height:max-content}.side button{display:block;width:100%;text-align:left;margin:5px 0}.adminMain{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{padding:18px;background:#122440;border:1px solid var(--line);border-radius:13px}.stat strong{font-size:27px;display:block}.stat span{font-size:11px;color:var(--muted)}.tableWrap{overflow:auto;border:1px solid var(--line);border-radius:13px;margin-top:17px}table{border-collapse:collapse;width:100%;min-width:600px;font-size:12px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:#91bfff;background:#10213a}td{color:#c7d3e5}.notice{padding:12px 14px;border:1px solid #806d35;background:#302911;color:#f1d995;border-radius:10px;font-size:12px;margin:14px 0}.adminPanel{padding:20px;background:#0e1e36;border:1px solid var(--line);border-radius:14px;margin-top:17px}
-@media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr;padding:65px 0 45px}.visual{min-height:340px}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.adminShell{grid-template-columns:1fr}.side{display:flex;gap:6px;overflow:auto}.side button{white-space:nowrap;width:auto}.cta{align-items:flex-start;flex-direction:column}}
-@media(max-width:560px){.nav{height:66px}.brand{font-size:12px}.actions .btn{padding:8px 10px}.hero h1{font-size:45px}.grid,.steps,.stats{grid-template-columns:1fr}.formGrid{grid-template-columns:1fr}.field.full{grid-column:auto}.visual{min-height:300px}.orbit{transform:scale(.82);margin:15px auto}.section{padding:55px 0}.cta{padding:24px}.values{grid-template-columns:1fr 1fr}}
-</style>
+<title>Home | DHAWAN DIGITAL</title>
+<meta name="description" content="DHAWAN DIGITAL — Think Digital. Grow Global.">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="top"><div class="wrap nav">
-<a class="brand" href="#home"><span class="mark">D</span><span>DHAWAN DIGITAL<small>THINK DIGITAL. GROW GLOBAL.</small></span></a>
-<nav class="links"><a href="#home" data-en="Home" data-hi="होम">Home</a><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a><a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a><a href="#careers" data-en="Careers" data-hi="करियर">Careers</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></nav>
-<div class="actions"><button class="btn ghost" id="langBtn" type="button">हिन्दी</button><a class="btn primary" href="#contact" data-en="Let's Talk" data-hi="बात करें">Let's Talk</a></div>
-</div></header>
 
-<main id="publicSite">
-<section class="wrap hero" id="home"><div>
-<span class="eyebrow"><i class="dot"></i><span data-en="Digital growth partner" data-hi="आपकी डिजिटल ग्रोथ का साथी">Digital growth partner</span></span>
-<h1><span data-en="Build your" data-hi="अपने बिज़नेस को">Build your</span><br><span data-en="digital future." data-hi="डिजिटल भविष्य से जोड़ें।">digital future.</span></h1>
-<p class="lead" data-en="We help businesses build a stronger digital presence through thoughtful design, smart technology and practical digital marketing." data-hi="हम बेहतर डिज़ाइन, स्मार्ट टेक्नोलॉजी और डिजिटल मार्केटिंग के ज़रिए व्यवसायों की ऑनलाइन पहचान मज़बूत बनाने में मदद करते हैं।">We help businesses build a stronger digital presence through thoughtful design, smart technology and practical digital marketing.</p>
-<div class="heroBtns"><a class="btn primary" href="#services" data-en="Explore Services →" data-hi="सेवाएँ देखें →">Explore Services →</a><a class="btn ghost" href="#contact" data-en="Start a Project" data-hi="प्रोजेक्ट शुरू करें">Start a Project</a></div><div class="heroNote">Strategy · Creativity · Technology</div>
-</div><div class="visual"><div class="orbit"><span class="orbtag t1">DIGITAL</span><span class="orbtag t2">CREATIVE</span><span class="orbtag t3">GROWTH</span><div class="core">D</div></div><div class="visualFoot"><span>DHAWAN DIGITAL</span><span>EST. 2026</span></div></div></section>
+<header class="top">
+<div class="wrap nav">
 
-<section class="section" id="about"><div class="wrap about"><div><div class="sectionHead"><div class="kicker" data-en="Who we are" data-hi="हम कौन हैं">Who we are</div><h2 data-en="Ideas into digital impact." data-hi="विचारों को डिजिटल पहचान देना।">Ideas into digital impact.</h2><p class="sub" data-en="DHAWAN DIGITAL is an emerging digital agency focused on helping individuals, startups and local businesses take confident steps online. We believe good digital work should be clear, useful and built around real goals." data-hi="DHAWAN DIGITAL एक उभरती हुई डिजिटल एजेंसी है, जिसका उद्देश्य व्यक्तियों, स्टार्टअप्स और स्थानीय व्यवसायों को ऑनलाइन आगे बढ़ने में मदद करना है। हमारा मानना है कि अच्छा डिजिटल काम स्पष्ट, उपयोगी और वास्तविक लक्ष्यों पर आधारित होना चाहिए।">DHAWAN DIGITAL is an emerging digital agency focused on helping individuals, startups and local businesses take confident steps online. We believe good digital work should be clear, useful and built around real goals.</p></div>
-<div class="values"><div class="value"><b>Our Vision</b><span>Make digital growth more accessible.</span></div><div class="value"><b>Our Mission</b><span>Create practical digital solutions.</span></div><div class="value"><b>Our Approach</b><span>Transparent, creative and focused.</span></div><div class="value"><b>Our Promise</b><span>Care in every project.</span></div></div></div>
-<div class="aboutBox"><div class="kicker">DHAWAN DIGITAL</div><h2>Think Digital.<br>Grow Global.</h2><p class="sub">A modern mindset for a connected world.</p><div style="height:1px;background:#34517a;margin:25px 0"></div><p style="color:#d5e5fa;font-size:13px">We are building our services and portfolio step by step. Get in touch to discuss your goals.</p></div></div></section>
+<a class="brand" href="index.html">
+<span class="mark">D</span>
+<span>DHAWAN DIGITAL
+<small>THINK DIGITAL. GROW GLOBAL.</small>
+</span>
+</a>
 
-<section class="section" id="services" style="background:#0a172b"><div class="wrap"><div class="sectionHead"><div class="kicker">What we do</div><h2>Digital services for real growth.</h2><p class="sub">Choose the support your business needs today, with room to grow tomorrow.</p></div><div class="grid">
-<article class="card"><div class="ico">◉</div><h3>Social Media Marketing</h3><p>Build an active, consistent and engaging presence across social platforms.</p></article>
-<article class="card"><div class="ico">⌘</div><h3>Website Development</h3><p>Responsive websites that present your brand clearly on every screen.</p></article>
-<article class="card"><div class="ico">⌕</div><h3>SEO</h3><p>Improve website structure and search visibility with practical SEO.</p></article>
-<article class="card"><div class="ico">✧</div><h3>Branding &amp; Design</h3><p>Create a memorable identity with thoughtful graphics and brand assets.</p></article>
-<article class="card"><div class="ico">⌖</div><h3>Google Business Profile</h3><p>Help local customers discover and connect with your business.</p></article>
-<article class="card"><div class="ico">↗</div><h3>Digital Advertising</h3><p>Campaign planning and paid promotion support as your business grows.</p></article>
-</div></div></section>
+<nav class="links">
+<a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="careers.html">Careers</a>
+<a href="contact.html">Contact</a>
+</nav>
 
-<section class="section" id="process"><div class="wrap"><div class="sectionHead"><div class="kicker">How we work</div><h2>A clear path from idea to launch.</h2></div><div class="steps">
-<div class="step"><strong>01 / DISCOVER</strong><h3>Understand</h3><p>We listen to your goals, audience and requirements.</p></div><div class="step"><strong>02 / CREATE</strong><h3>Build</h3><p>We plan and create a practical solution for your business.</p></div><div class="step"><strong>03 / IMPROVE</strong><h3>Grow</h3><p>We review the work and identify the next opportunities.</p></div>
-</div></div></section>
+<div class="actions">
+<div class="account">
+<button class="btn" id="accountToggle" type="button">
+Account ▾
+</button>
 
-<section class="section" id="careers" style="background:#0a172b"><div class="wrap">
-<div class="cta"><div><div class="kicker">Join our journey</div><h2>Learn, create and grow with us.</h2><p>We welcome internship and project-based freelance applications.</p></div><a class="btn primary" href="#apply">Apply to Join →</a></div>
-<div class="sectionHead" style="margin:35px 0 18px" id="apply"><div class="kicker">Careers application</div><h2>Tell us about yourself.</h2><p class="sub">Submitting this form is an application only, not a job or internship offer.</p></div>
-<form class="card formCard" id="careerForm"><div class="formGrid">
-<div class="field"><label>Full name *</label><input name="name" required maxlength="90"></div><div class="field"><label>Email *</label><input type="email" name="email" required maxlength="254"></div>
-<div class="field"><label>Phone *</label><input name="phone" required maxlength="20"></div><div class="field"><label>City / State</label><input name="location" maxlength="120"></div>
-<div class="field"><label>Application type *</label><select name="type" required><option value="Internship">Internship</option><option value="Freelance">Freelance</option></select></div>
-<div class="field"><label>Position *</label><select name="position" required><option>Social Media Assistant</option><option>Graphic Designer</option><option>Content Writer</option><option>Website Developer</option><option>SEO Assistant</option><option>Video Editor</option><option>Digital Marketing Assistant</option><option>Other</option></select></div>
-<div class="field"><label>Education / Experience</label><input name="education" maxlength="200"></div><div class="field"><label>Portfolio link (optional)</label><input name="portfolio" type="url" maxlength="500" placeholder="https://"></div>
-<div class="field full"><label>Skills and a short introduction *</label><textarea name="message" required maxlength="1200"></textarea></div>
-<div class="field full"><label style="display:flex;gap:9px;align-items:flex-start"><input type="checkbox" required style="width:auto;margin-top:4px"><span>I confirm the information is accurate and agree to be contacted about this application.</span></label></div>
-</div><button class="btn primary" type="submit">Submit Application</button><p class="hint" id="careerStatus" role="status">Your application will be sent securely to DHAWAN DIGITAL.</p></form>
-</div></section>
+<div class="account-menu hidden" id="accountMenu">
 
-<section class="section" id="contact"><div class="wrap about"><div><div class="sectionHead"><div class="kicker">Get in touch</div><h2>Have a project in mind?</h2><p class="sub">Tell us what you want to build. We will review your message and get back to you.</p></div><p style="color:#9eacc4;font-size:13px">Email: <span style="color:#8ec3ff">dhawandigital.company@gmail.com</span></p></div>
-<form class="card" id="contactForm"><div class="formGrid"><div class="field"><label>Your name *</label><input name="name" required maxlength="90"></div><div class="field"><label>Email *</label><input name="email" type="email" required maxlength="254"></div><div class="field full"><label>How can we help? *</label><textarea name="message" required maxlength="1200"></textarea></div></div><button class="btn primary" type="submit">Send Message</button><p class="hint" id="contactStatus" role="status">Your message will be sent securely to DHAWAN DIGITAL.</p></form>
-</div></section>
+<a href="profile.html">Profile</a>
+
+<button type="button" data-login>
+Login with Google
+</button>
+
+<a href="careers.html#apply" data-apply-link>
+Apply for Job
+</a>
+
+<a href="terms.html">Terms</a>
+
+<a href="settings.html">Settings</a>
+
+<button type="button" data-logout class="hidden">
+Logout
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</header>
+
+<main>
+
+<section class="wrap hero">
+
+<div>
+<span class="eyebrow">DIGITAL GROWTH PARTNER</span>
+
+<h1>
+<span>Build your</span><br>
+<span>digital future.</span>
+</h1>
+
+<p class="lead">
+We help businesses build a stronger digital presence
+through thoughtful design, smart technology and
+practical digital marketing.
+</p>
+
+<div class="heroBtns">
+<a class="btn primary" href="services.html">
+Explore Services →
+</a>
+
+<a class="btn ghost" href="contact.html">
+Start a Project
+</a>
+</div>
+
+<p class="muted">
+Strategy · Creativity · Technology
+</p>
+</div>
+
+<div class="visual">
+<div class="core">D</div>
+</div>
+
+</section>
+
+<section class="section">
+<div class="wrap">
+
+<div class="sectionHead">
+<div class="kicker">WHO WE ARE</div>
+
+<h2>Ideas into digital impact.</h2>
+
+<p class="sub">
+DHAWAN DIGITAL is an emerging digital agency
+focused on helping individuals, startups and
+local businesses take confident steps online.
+</p>
+</div>
+
+<a class="btn" href="about.html">
+Know About Us →
+</a>
+
+</div>
+</section>
+
+<section class="section">
+<div class="wrap">
+
+<div class="sectionHead">
+<div class="kicker">WHAT WE DO</div>
+
+<h2>Digital services for real growth.</h2>
+</div>
+
+<div class="grid">
+
+<article class="card">
+<h3>Social Media Marketing</h3>
+<p>Build an active and engaging presence.</p>
+</article>
+
+<article class="card">
+<h3>Website Development</h3>
+<p>Responsive websites for every screen.</p>
+</article>
+
+<article class="card">
+<h3>SEO</h3>
+<p>Improve structure and search visibility.</p>
+</article>
+
+</div>
+
+<p style="margin-top:20px">
+<a class="btn" href="services.html">
+View all services
+</a>
+</p>
+
+</div>
+</section>
+
+<section class="section">
+<div class="wrap panel">
+
+<div class="kicker">JOIN OUR JOURNEY</div>
+
+<h2>Learn, create and grow with us.</h2>
+
+<p class="sub">
+Explore current career opportunities and submit
+an application after signing in with Google.
+</p>
+
+<a class="btn primary" href="careers.html">
+Explore Careers →
+</a>
+
+</div>
+</section>
+
 </main>
 
-<section class="section hidden" id="adminSite"><div class="wrap"><div class="sectionHead"><div class="kicker">PRIVATE AREA</div><h2>Admin Dashboard</h2><p class="sub">Private workspace for DHAWAN DIGITAL.</p></div>
-<div id="adminGate" class="card adminGate"><h3>Admin Login</h3><p class="sub">Sign in with your authorized company account.</p><form id="loginForm"><div class="field" style="margin:15px 0"><label>Admin email</label><input id="adminEmail" type="email" autocomplete="username" required value="dhawandigital.company@gmail.com"></div><div class="field" style="margin:15px 0"><label>Password</label><input id="adminPassword" type="password" autocomplete="current-password" required></div><button class="btn primary" type="submit">Open Dashboard</button></form><p class="hint" id="loginStatus" role="status"></p></div>
-<div id="dashboard" class="hidden"><div class="adminShell"><aside class="side"><b style="display:block;margin:0 0 12px">Workspace</b><button class="btn" data-tab="overview">Overview</button><button class="btn" data-tab="applications">Applications</button><button class="btn" data-tab="messages">Messages</button><button class="btn" id="refreshBtn">Refresh data</button><button class="btn" id="exportBtn">Export CSV</button><button class="btn ghost" id="logoutBtn">Exit dashboard</button></aside>
-<div class="adminMain"><div id="overviewPanel"><div class="stats"><div class="stat"><strong id="appCount">0</strong><span>Applications</span></div><div class="stat"><strong id="msgCount">0</strong><span>Contact messages</span></div><div class="stat"><strong>EN / HI</strong><span>Website languages</span></div></div><div class="adminPanel"><h3>Welcome to your workspace</h3><p class="sub">Applications and contact messages are loaded from your private Firestore records.</p><p class="hint" id="dashboardStatus" role="status"></p></div></div>
-<div id="applicationsPanel" class="hidden"><h3>Applications</h3><div class="tableWrap"><table><thead><tr><th>Name</th><th>Type</th><th>Position</th><th>Email</th><th>Phone</th><th>Date</th><th>Message</th></tr></thead><tbody id="appRows"></tbody></table></div></div>
-<div id="messagesPanel" class="hidden"><h3>Contact messages</h3><div class="tableWrap"><table><thead><tr><th>Name</th><th>Email</th><th>Message</th><th>Date</th></tr></thead><tbody id="msgRows"></tbody></table></div></div>
-</div></div></div></div></section>
+<footer class="footer">
+<div class="wrap footrow">
 
-<footer class="footer"><div class="wrap footrow"><div><b style="color:#dce6f5">DHAWAN DIGITAL</b><br>Think Digital. Grow Global.</div><div>© <span id="year"></span> DHAWAN DIGITAL. All rights reserved.</div><div><a href="#home">Home</a> · <a href="#careers">Careers</a> · <a href="#contact">Contact</a> · <a href="#admin" id="adminLink">Admin</a></div></div></footer>
+<div>
+<b style="color:#dce6f5">DHAWAN DIGITAL</b>
+<br>
+Think Digital. Grow Global.
+</div>
 
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-import { getFirestore, collection, addDoc, getDocs, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+<div>
+© <span id="year"></span>
+DHAWAN DIGITAL. All rights reserved.
+</div>
 
-const firebaseConfig = {
-  apiKey: "AIzaSyAW1fTMLHObb2bSrE5zlPRsVZCOsEp02sM",
-  authDomain: "dhawandigital-9cf53.firebaseapp.com",
-  projectId: "dhawandigital-9cf53",
-  storageBucket: "dhawandigital-9cf53.firebasestorage.app",
-  messagingSenderId: "409554701780",
-  appId: "1:409554701780:web:977bb8fc1f0337b8e25a41",
-  measurementId: "G-GSXQMWST2S"
-};
-const ADMIN_UID = "WVs9ZQS52OTO1hQo712igZSlVIS2";
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const $ = s => document.querySelector(s);
-const $$ = s => [...document.querySelectorAll(s)];
-let language = "en";
-let cachedApplications = [];
-let cachedContacts = [];
+<div>
+<a href="terms.html">Terms</a> ·
+<a href="contact.html">Contact</a> ·
+<a href="admin.html">Admin</a>
+</div>
 
-$("#year").textContent = new Date().getFullYear();
-$("#langBtn").addEventListener("click", () => {
-  language = language === "en" ? "hi" : "en";
-  document.documentElement.lang = language;
-  $$("[data-en]").forEach(el => {
-    const value = el.getAttribute("data-" + language);
-    if (value !== null) el.innerHTML = value;
-  });
-  $("#langBtn").textContent = language === "en" ? "हिन्दी" : "English";
+</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent =
+new Date().getFullYear();
+
+const toggle = document.getElementById('accountToggle');
+const menu = document.getElementById('accountMenu');
+
+toggle.addEventListener('click', () => {
+menu.classList.toggle('hidden');
 });
 
-function showStatus(selector, message, isError = false) {
-  const el = $(selector);
-  if (el) {
-    el.textContent = message;
-    el.style.color = isError ? "#ffaaa8" : "#72ddb0";
-  }
+document.addEventListener('click', event => {
+if (!event.target.closest('.account')) {
+menu.classList.add('hidden');
 }
-function readableDate(value) {
-  if (!value) return "—";
-  try {
-    return value.toDate ? value.toDate().toLocaleString() : new Date(value).toLocaleString();
-  } catch { return "—"; }
-}
-function escapeHTML(value) {
-  return String(value ?? "").replace(/[&<>"']/g, ch => ({
-    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
-  })[ch]);
-}
-
-$("#careerForm").addEventListener("submit", async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector('button[type="submit"]');
-  button.disabled = true;
-  showStatus("#careerStatus", "Submitting your application…");
-  const data = Object.fromEntries(new FormData(form).entries());
-  try {
-    await addDoc(collection(db, "applications"), { ...data, createdAt: serverTimestamp() });
-    form.reset();
-    showStatus("#careerStatus", "Application submitted successfully. Thank you!");
-  } catch (error) {
-    console.error("Application submission error:", error);
-    showStatus("#careerStatus", "Could not submit right now. Please try again later.", true);
-  } finally {
-    button.disabled = false;
-  }
-});
-
-$("#contactForm").addEventListener("submit", async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector('button[type="submit"]');
-  button.disabled = true;
-  showStatus("#contactStatus", "Sending your message…");
-  const data = Object.fromEntries(new FormData(form).entries());
-  try {
-    await addDoc(collection(db, "contacts"), { ...data, createdAt: serverTimestamp() });
-    form.reset();
-    showStatus("#contactStatus", "Message sent successfully. Thank you!");
-  } catch (error) {
-    console.error("Contact submission error:", error);
-    showStatus("#contactStatus", "Could not send your message right now. Please try again later.", true);
-  } finally {
-    button.disabled = false;
-  }
-});
-
-$("#adminLink").addEventListener("click", event => {
-  event.preventDefault();
-  $("#publicSite").classList.add("hidden");
-  $("#adminSite").classList.remove("hidden");
-  $("#adminGate").classList.remove("hidden");
-  $("#dashboard").classList.add("hidden");
-  window.scrollTo(0, 0);
-});
-$("#loginForm").addEventListener("submit", async event => {
-  event.preventDefault();
-  const email = $("#adminEmail").value.trim();
-  const password = $("#adminPassword").value;
-  const button = event.currentTarget.querySelector('button[type="submit"]');
-  button.disabled = true;
-  showStatus("#loginStatus", "Signing in…");
-  try {
-    const credential = await signInWithEmailAndPassword(auth, email, password);
-    if (credential.user.uid !== ADMIN_UID) {
-      await signOut(auth);
-      showStatus("#loginStatus", "This account is not authorized as the DHAWAN DIGITAL admin.", true);
-      return;
-    }
-    $("#adminGate").classList.add("hidden");
-    $("#dashboard").classList.remove("hidden");
-    await loadDashboard();
-  } catch (error) {
-    console.error("Admin sign-in error:", error);
-    showStatus("#loginStatus", "Login failed. Check your email and password, then try again.", true);
-  } finally {
-    button.disabled = false;
-  }
-});
-
-onAuthStateChanged(auth, async user => {
-  if (user && user.uid === ADMIN_UID && !$("#adminSite").classList.contains("hidden")) {
-    $("#adminGate").classList.add("hidden");
-    $("#dashboard").classList.remove("hidden");
-    await loadDashboard();
-  } else if (!user || user.uid !== ADMIN_UID) {
-    $("#dashboard").classList.add("hidden");
-    $("#adminGate").classList.remove("hidden");
-  }
-});
-
-$("#logoutBtn").addEventListener("click", async () => {
-  try {
-    await signOut(auth);
-    $("#dashboard").classList.add("hidden");
-    $("#adminGate").classList.remove("hidden");
-    $("#adminPassword").value = "";
-    $("#publicSite").classList.remove("hidden");
-    $("#adminSite").classList.add("hidden");
-    location.hash = "home";
-    window.scrollTo(0, 0);
-  } catch (error) {
-    console.error("Logout error:", error);
-    showStatus("#dashboardStatus", "Could not log out. Please try again.", true);
-  }
-});
-
-async function loadDashboard() {
-  if (!auth.currentUser || auth.currentUser.uid !== ADMIN_UID) return;
-  showStatus("#dashboardStatus", "Loading records…");
-  try {
-    const [applicationSnapshot, contactSnapshot] = await Promise.all([
-      getDocs(collection(db, "applications")),
-      getDocs(collection(db, "contacts"))
-    ]);
-    cachedApplications = applicationSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
-    cachedContacts = contactSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
-    $("#appCount").textContent = cachedApplications.length;
-    $("#msgCount").textContent = cachedContacts.length;
-    $("#appRows").innerHTML = cachedApplications.map(item => `<tr>
-      <td>${escapeHTML(item.name)}</td><td>${escapeHTML(item.type)}</td>
-      <td>${escapeHTML(item.position)}</td><td>${escapeHTML(item.email)}</td>
-      <td>${escapeHTML(item.phone)}</td><td>${escapeHTML(readableDate(item.createdAt))}</td>
-      <td>${escapeHTML(item.message)}</td></tr>`).join("") || '<tr><td colspan="7">No applications yet.</td></tr>';
-    $("#msgRows").innerHTML = cachedContacts.map(item => `<tr>
-      <td>${escapeHTML(item.name)}</td><td>${escapeHTML(item.email)}</td>
-      <td>${escapeHTML(item.message)}</td><td>${escapeHTML(readableDate(item.createdAt))}</td>
-      </tr>`).join("") || '<tr><td colspan="4">No messages yet.</td></tr>';
-    showStatus("#dashboardStatus", "Records loaded successfully.");
-  } catch (error) {
-    console.error("Dashboard data error:", error);
-    showStatus("#dashboardStatus", "Could not load records. Check Firestore rules and your admin account.", true);
-  }
-}
-$("#refreshBtn").addEventListener("click", loadDashboard);
-$$("[data-tab]").forEach(button => button.addEventListener("click", () => {
-  ["overview", "applications", "messages"].forEach(tab =>
-    $("#" + tab + "Panel").classList.toggle("hidden", tab !== button.dataset.tab)
-  );
-}));
-$("#exportBtn").addEventListener("click", () => {
-  const rows = [
-    ["Record","Name","Email","Phone","Type","Position","Message","Date"],
-    ...cachedApplications.map(item => ["Application",item.name,item.email,item.phone,item.type,item.position,item.message,readableDate(item.createdAt)]),
-    ...cachedContacts.map(item => ["Contact",item.name,item.email,"","","",item.message,readableDate(item.createdAt)])
-  ];
-  const csv = rows.map(row => row.map(value => '"' + String(value ?? "").replace(/"/g,'""') + '"').join(",")).join("\n");
-  const blob = new Blob([csv], { type:"text/csv;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const anchor = document.createElement("a");
-  anchor.href = url;
-  anchor.download = "dhawan-digital-records.csv";
-  anchor.click();
-  URL.revokeObjectURL(url);
 });
 </script>
+
+<script type="module" src="app.js"></script>
+
 </body>
 </html>
