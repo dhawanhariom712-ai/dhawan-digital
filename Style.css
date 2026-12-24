@@ -1,0 +1,246 @@
+
+:root {
+  --bg: #081225;
+  --panel: #101e38;
+  --blue: #2878ff;
+  --muted: #9eacc4;
+  --line: #263957;
+  --white: #f7faff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 80% 0%, #14366a55, transparent 42%), var(--bg);
+  color: var(--white);
+  font: 16px/1.6 Inter, system-ui, sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; cursor: pointer; }
+
+.wrap { width: min(1160px, 92%); margin: auto; }
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #081225ef;
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 850;
+  letter-spacing: .09em;
+}
+
+.brand small {
+  display: block;
+  color: #a9bbd8;
+  font-size: 9px;
+}
+
+.mark, .core {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #2878ff, #102c62);
+  color: white;
+  border: 1px solid #8dbaff;
+  font: 900 25px Georgia;
+}
+
+.mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+}
+
+.links, .actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.links { color: #c1cde0; font-size: 13px; }
+
+.links a:hover, .links a[aria-current="page"] {
+  color: #70b3ff;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid #41618d;
+  border-radius: 10px;
+  padding: 10px 16px;
+  color: white;
+  background: #142744;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.btn.primary {
+  background: linear-gradient(110deg, #1768ed, #3699ff);
+  border-color: #4698ff;
+}
+
+.btn.ghost { background: transparent; }
+
+.hero {
+  padding: 90px 0;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.eyebrow, .kicker {
+  color: #70b3ff;
+  font-size: 11px;
+  letter-spacing: .16em;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 6vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, #fff, #82baff);
+  color: transparent;
+  background-clip: text;
+}
+
+.lead, .sub, .muted { color: var(--muted); }
+
+.lead { max-width: 600px; font-size: 17px; }
+
+.heroBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.visual {
+  min-height: 350px;
+  border: 1px solid #34517a;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #12294b, #09152a);
+  display: grid;
+  place-items: center;
+}
+
+.core {
+  width: 150px;
+  height: 150px;
+  border-radius: 35px;
+  font-size: 90px;
+  box-shadow: 0 0 55px #2878ff77;
+}
+
+.section { padding: 75px 0; }
+
+.sectionHead { max-width: 650px; margin-bottom: 30px; }
+
+.section h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.card, .panel {
+  background: linear-gradient(145deg, #122440, #0d1a30);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 23px;
+}
+
+.card h3 { margin-top: 0; }
+
+.card p { color: var(--muted); font-size: 13px; }
+
+.panel { padding: 35px; }
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 0;
+  color: #8fa1bd;
+  font-size: 12px;
+}
+
+.footrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.account { position: relative; }
+
+.account-menu {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  width: 190px;
+  padding: 10px;
+  background: #101e38;
+  border: 1px solid #34517a;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px #0008;
+}
+
+.account-menu a, .account-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  color: #dceaff;
+  background: transparent;
+  border: 0;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.account-menu a:hover, .account-menu button:hover {
+  background: #1b3457;
+}
+
+.hidden { display: none !important; }
+
+@media(max-width:850px) {
+  .links { display: none; }
+  .hero { grid-template-columns: 1fr; padding: 60px 0; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width:560px) {
+  .nav { min-height: 66px; }
+  .brand { font-size: 12px; }
+  .grid { grid-template-columns: 1fr; }
+  .section { padding: 55px 0; }
+  .visual { min-height: 280px; }
+  .panel { padding: 24px; }
+}
