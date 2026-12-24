@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | DHAWAN DIGITAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html">DHAWAN DIGITAL</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <p class="eyebrow">ACCOUNT PREFERENCES</p>
+    <h1>Account <span>Settings</span></h1>
+  </section>
+
+  <section class="section card">
+    <h2>Account Information</h2>
+    <p id="settingsEmail">Checking login status...</p>
+
+    <div class="divider"></div>
+
+    <h2>Language</h2>
+    <select id="languageSetting">
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+    </select>
+
+    <div class="divider"></div>
+
+    <h2>Privacy</h2>
+    <p>Your account is authenticated using Google Sign-In.</p>
+    <p>Do not share your account credentials with anyone.</p>
+
+    <div class="divider"></div>
+
+    <h2>Account Actions</h2>
+    <button class="btn" id="logoutButton">Logout</button>
+    <p id="settingsStatus" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 DHAWAN DIGITAL. All rights reserved.</p>
+  <p>Think Digital. Grow Global.</p>
+</footer>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+  import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAW1fTMLHObb2bSrE5zlPRsVZCOsEp02sM",
+    authDomain: "dhawandigital-9cf53.firebaseapp.com",
+    projectId: "dhawandigital-9cf53",
+    storageBucket: "dhawandigital-9cf53.firebasestorage.app",
+    messagingSenderId: "409554701780",
+    appId: "1:409554701780:web:977bb8fc1f0337b8e25a41",
+    measurementId: "G-GSXQMWST2S"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  onAuthStateChanged(auth, user => {
+    const email = document.getElementById("settingsEmail");
+
+    if (user) {
+      email.textContent = "Logged in as: " + user.email;
+    } else {
+      email.textContent = "You are not logged in. Please login first.";
+      window.location.href = "index.html";
+    }
+  });
+
+  document.getElementById("logoutButton").addEventListener("click", async () => {
+    try {
+      await signOut(auth);
+      window.location.href = "index.html";
+    } catch (error) {
+      document.getElementById("settingsStatus").textContent = error.message;
+    }
+  });
+</script>
+
+</body>
+</html>
