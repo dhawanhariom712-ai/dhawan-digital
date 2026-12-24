@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply | DHAWAN DIGITAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html">DHAWAN DIGITAL</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <p class="eyebrow">CAREER OPPORTUNITIES</p>
+    <h1>Application <span>Form</span></h1>
+    <p>Please log in with Google before filling out this application.</p>
+  </section>
+
+  <section class="section card" id="loginRequired">
+    <h2>Login Required</h2>
+    <p>You must log in with your Google account before applying.</p>
+    <button class="btn" data-login>Login with Google</button>
+  </section>
+
+  <section class="section card hidden" id="applicationSection">
+    <h2>Personal Information</h2>
+
+    <form id="applicationForm">
+      <label for="applicantName">Full Name</label>
+      <input id="applicantName" name="applicantName" required>
+
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="phone">Mobile Number</label>
+      <input id="phone" name="phone" type="tel" required>
+
+      <label for="location">Location</label>
+      <input id="location" name="location" required>
+
+      <label for="education">Education</label>
+      <input id="education" name="education" required>
+
+      <label for="applicationType">Application Type</label>
+      <select id="applicationType" name="applicationType" required>
+        <option value="">Select Type</option>
+        <option value="job">Job</option>
+        <option value="internship">Internship</option>
+        <option value="training">Training</option>
+        <option value="freelance">Project-Based Freelance</option>
+      </select>
+
+      <label for="position">Position / Role</label>
+      <select id="position" name="position" required>
+        <option value="">Select Position</option>
+        <option value="social_media_assistant">Social Media Assistant</option>
+        <option value="graphic_designer">Graphic Designer</option>
+        <option value="content_writer">Content Writer</option>
+        <option value="website_developer">Website Developer</option>
+        <option value="seo_assistant">SEO Assistant</option>
+        <option value="video_editor">Video Editor</option>
+        <option value="digital_marketing_assistant">Digital Marketing Assistant</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="portfolio">Portfolio / Work Link (Optional)</label>
+      <input id="portfolio" name="portfolio" type="url">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button class="btn" type="submit">Submit Application</button>
+      <p id="applicationStatus" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 DHAWAN DIGITAL. All rights reserved.</p>
+  <p>Think Digital. Grow Global.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
