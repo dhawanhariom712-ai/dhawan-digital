@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile | DHAWAN DIGITAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html">DHAWAN DIGITAL</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="careers.html">Careers</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <p class="eyebrow">MY ACCOUNT</p>
+    <h1>My <span>Profile</span></h1>
+  </section>
+
+  <section class="section card">
+    <div id="profileLoading">Checking login status...</div>
+
+    <div id="profileContent" class="hidden">
+      <div class="profile-avatar" id="profileAvatar">U</div>
+
+      <h2 id="profileName">User</h2>
+      <p id="profileEmail"></p>
+
+      <div class="divider"></div>
+
+      <p><strong>Account Provider:</strong> Google</p>
+      <p><strong>Account Status:</strong> Active</p>
+
+      <button class="btn" data-logout>Logout</button>
+    </div>
+
+    <div id="profileLogin" class="hidden">
+      <h2>Login Required</h2>
+      <p>Please log in with Google to view your profile.</p>
+      <a class="btn" href="index.html">Go to Login</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 DHAWAN DIGITAL. All rights reserved.</p>
+  <p>Think Digital. Grow Global.</p>
+</footer>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+  import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAW1fTMLHObb2bSrE5zlPRsVZCOsEp02sM",
+    authDomain: "dhawandigital-9cf53.firebaseapp.com",
+    projectId: "dhawandigital-9cf53",
+    storageBucket: "dhawandigital-9cf53.firebasestorage.app",
+    messagingSenderId: "409554701780",
+    appId: "1:409554701780:web:977bb8fc1f0337b8e25a41",
+    measurementId: "G-GSXQMWST2S"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  onAuthStateChanged(auth, user => {
+    document.getElementById("profileLoading").classList.add("hidden");
+
+    if (user) {
+      document.getElementById("profileContent").classList.remove("hidden");
+      document.getElementById("profileName").textContent = user.displayName || "User";
+      document.getElementById("profileEmail").textContent = user.email || "";
+      document.getElementById("profileAvatar").textContent =
+        (user.displayName || user.email || "U").charAt(0).toUpperCase();
+    } else {
+      document.getElementById("profileLogin").classList.remove("hidden");
+    }
+  });
+</script>
+
+</body>
+</html>
