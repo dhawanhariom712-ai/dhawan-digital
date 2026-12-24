@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | DHAWAN DIGITAL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html">DHAWAN DIGITAL</a>
+    <nav class="nav">
+      <a href="index.html">Website</a>
+      <a href="profile.html">Profile</a>
+      <button class="btn" data-logout>Logout</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <p class="eyebrow">MANAGEMENT PANEL</p>
+    <h1>Admin <span>Dashboard</span></h1>
+    <p>Manage company activities from one place.</p>
+  </section>
+
+  <section class="section card" id="adminLogin">
+    <h2>Admin Access Required</h2>
+    <p>Please sign in using the authorized administrator Google account.</p>
+    <button class="btn" data-login>Login with Google</button>
+    <p id="adminStatus" aria-live="polite"></p>
+  </section>
+
+  <section class="section hidden" id="adminPanel">
+    <h2>Dashboard Overview</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Applications</h3>
+        <p id="applicationCount">Not connected yet</p>
+      </div>
+
+      <div class="card">
+        <h3>Contact Messages</h3>
+        <p id="messageCount">Not connected yet</p>
+      </div>
+
+      <div class="card">
+        <h3>Employees</h3>
+        <p>Management setup pending</p>
+      </div>
+    </div>
+
+    <section class="section card">
+      <h2>Job Applications</h2>
+      <p>Application records will appear here after the Firestore connection is added.</p>
+      <div id="applicationsList">Waiting for database connection.</div>
+    </section>
+
+    <section class="section card">
+      <h2>Contact Messages</h2>
+      <p>Contact records will appear here after the Firestore connection is added.</p>
+      <div id="messagesList">Waiting for database connection.</div>
+    </section>
+
+    <section class="section card">
+      <h2>Manage Jobs</h2>
+      <p>Job posting and vacancy management will be connected in the next development step.</p>
+    </section>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 DHAWAN DIGITAL. All rights reserved.</p>
+  <p>Think Digital. Grow Global.</p>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  // Dashboard data and administrator authorization
+  // will be connected after the Google account UID
+  // and Firestore security rules are verified.
+</script>
+
+</body>
+</html>
