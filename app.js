@@ -31,6 +31,31 @@ const firebaseConfig = {
 
     window.ddAuth = auth;
 
+    // Add a visible login option on pages without one
+    if (!document.querySelector("[data-login]")) {
+      const loginButton = document.createElement("button");
+      loginButton.type = "button";
+      loginButton.textContent = "Login with Google";
+      loginButton.setAttribute("data-login", "");
+
+      loginButton.style.cssText = `
+        position:fixed;
+        right:16px;
+        bottom:18px;
+        z-index:99999;
+        padding:13px 18px;
+        border:0;
+        border-radius:10px;
+        background:#2878ff;
+        color:white;
+        font-weight:700;
+        cursor:pointer;
+        box-shadow:0 5px 20px #0005;
+      `;
+
+      document.body.appendChild(loginButton);
+    }
+
     // Google Login
     document.querySelectorAll("[data-login]").forEach(button => {
       button.addEventListener("click", async event => {
@@ -41,6 +66,7 @@ const firebaseConfig = {
           alert("Login successful!");
           window.location.reload();
         } catch (error) {
+          console.error(error);
           alert("Login failed: " + error.message);
         }
       });
@@ -55,12 +81,12 @@ const firebaseConfig = {
           await signOut(auth);
           window.location.href = "index.html";
         } catch (error) {
-          alert(error.message);
+          alert("Logout failed: " + error.message);
         }
       });
     });
 
-    // Login Status
+    // Login status
     onAuthStateChanged(auth, user => {
       window.ddCurrentUser = user || null;
 
@@ -76,6 +102,10 @@ const firebaseConfig = {
         el.textContent = user ? user.email : "Guest";
       });
 
+      document.querySelectorAll('a[href="profile.html"]').forEach(el => {
+        el.style.display = user ? "" : "none";
+      });
+
       // Protect application links
       document.querySelectorAll("[data-apply-link]").forEach(link => {
         link.addEventListener("click", event => {
@@ -87,11 +117,10 @@ const firebaseConfig = {
         });
       });
 
-      // Protect restricted pages
+      // Protect user pages
       const protectedPages = [
         "profile.html",
-        "settings.html",
-        "admin.html"
+        "settings.html"
       ];
 
       const currentPage = window.location.pathname
